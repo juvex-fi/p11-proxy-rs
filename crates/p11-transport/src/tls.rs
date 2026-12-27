@@ -19,6 +19,9 @@ use std::os::fd::AsRawFd;
 use std::sync::Arc;
 use std::time::Duration;
 
+// rustls deprecates its `ring` provider for having no post-quantum key exchange; moving to another
+// provider changes what the library links, so it is a decision of its own.
+#[allow(deprecated)]
 fn provider() -> Arc<rustls::crypto::CryptoProvider> {
     Arc::new(rustls::crypto::ring::default_provider())
 }

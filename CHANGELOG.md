@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Dependencies with security advisories updated: `rustls` 0.23.49, `rustls-webpki` 0.103.17, `rustix` 1.1.7.
+
 ## 1.0.0
 
 The first release: a from-scratch rewrite in Rust of the C
